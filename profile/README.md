@@ -11,7 +11,7 @@ Welcome to **Recast Actor** (`recast.actor`) — an AI video character replaceme
 ### 🔗 Resources & Ecosystem
 
 - **Web App:** [recast.actor](https://recast.actor)
-- **Reel Engine:** [remake.reel](https://remake.reel)
+- **Reel Engine:** [recast.actor/remake.reel](https://recast.actor/remake.reel)
 - **GitHub:** [github.com/recast-actor](https://github.com/recast-actor)
 
 ### 🤝 Contributing & Contact
